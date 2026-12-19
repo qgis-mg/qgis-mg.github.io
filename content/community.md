@@ -65,6 +65,7 @@ Découvrez les contributeurs qui soutiennent QGIS à Madagascar.
 ### Comment nous rejoindre
 
 - Email : qgismg@googlegroups.com
+- Discord: https://discord.gg/FczCBCCq2R
 - [Suivez les actualités](/blog/)
 <!-- - Rejoignez notre chat : [lien] -->
 

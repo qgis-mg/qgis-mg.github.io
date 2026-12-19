@@ -16,16 +16,17 @@ Restez informés de nos prochaines rencontres, ateliers et conférences. Rejoign
 
 {{< rich-box-start layoutClass="has-right rounded" >}}
 {{< rich-content-start themeClass="coloring-2" >}}
-### Rencontre du Groupe d'utilisateurs QGIS (exemple)
+### Hetsika ara-tserasera QGIS Madagasikara
 
-Quand : [Date]  
-Où : [Ville / En ligne]
+Quand : 19 Desambra 2026 - 10 ora 
 
-{{< button class = "is-primary1" link = "https://usergroup.qgis.org/" text = "En savoir plus" >}} 
+Où : En ligne
+
+{{< button class = "is-primary1" link = "https://meet.google.com/gfg-gvqh-gwu/" text = "Rejoindre la réunion" >}} 
 
 {{< rich-content-end >}}
 {{< rich-right-start >}}
-![](https://usergroup.qgis.org/visualization_center.webp)
+![](./media/19-dec.jpg)
 {{< rich-right-end >}}
 {{< rich-box-end >}}
 
